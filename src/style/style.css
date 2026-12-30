@@ -51,3 +51,53 @@ textarea, select{
 button{
 cursor: pointer;
 }
+
+body{
+  background-color: #1E1033;
+  padding: 40px 20px;
+}
+
+.main-content{
+  width: 40vw;
+  margin:  0 auto;
+  color:#ffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.forecast-title{
+  font-size: 2rem;
+}
+
+.weather-title{
+  font-size: 1.3rem;
+}
+
+.search{
+  display: flex;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+.search input{
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: .5rem;
+  border-radius: 16px;
+}
+
+.search button{
+  padding: .5rem;
+  border-radius: 15px;
+  border: none;
+}
+
+.data-provide-title{
+  text-align: center;
+  font-size: .8rem;
+  padding-top: 1rem;
+}
+
+.data-provide-title a{
+  border-bottom: 1px solid salmon;
+}
